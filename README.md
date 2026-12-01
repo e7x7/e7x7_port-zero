@@ -1,6 +1,6 @@
 # port/folio1.0
 
-https://www.e7x7.space/
+https://e7x7-portfolio.vercel.app/
 the first version of my first portfolio.
 
 sound and visuals are by me.
